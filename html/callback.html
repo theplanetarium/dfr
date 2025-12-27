@@ -1,0 +1,14 @@
+
+<!-- saved from url=(0053)https://accounts.binance.com/en/login/switch/callback -->
+<html><div id="in-page-channel-node-id" data-channel-name="in_page_channel_F7WLtw"></div><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>
+    window.addEventListener('storage', (e) => {
+      if(e.key === 'refreshPage' && e.newValue) {
+         window.parent.postMessage('refreshPageToParent', '*')
+      }
+    })
+    window.addEventListener('message', function(event) {
+      if (event.data === 'refreshPage') {
+          window.localStorage.setItem('refreshPage', Date.now().toString())
+      }
+    })
+  </script><style>undefined</style></head><body></body></html>
